@@ -92,6 +92,7 @@
   "rsvp": true,
   "apiUrl": "https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec",
   "siteUrl": "https://gpals8956-dot.github.io/wedding/",
+  "kakaoKey": "43c40acf006a47e3f2bd158b45bc7a9f",
   "ogTitle": "",
   "ogDesc": "",
   "ogFrom": "cover",
@@ -128,8 +129,7 @@
    "g16.jpg",
    "g17.jpg",
    "g18.jpg",
-   "g19.jpg",
-   "g20.jpg"
+   "g19.jpg"
   ],
   "music": "music.mp3"
  },
