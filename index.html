@@ -9,10 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="황인호 ♥ 김혜민 결혼합니다">
 <meta property="og:description" content="2027년 3월 6일 토요일 오전 11시 · 하우스 오브 더 라움">
-<meta property="og:image" content="https://github.com/gpals8956-dot/wedding/images/og.jpg?v=mxuc4nms">
+<meta property="og:image" content="https://gpals8956-dot.github.io/wedding/images/og.jpg?v=mxudw7tp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://github.com/gpals8956-dot/wedding/">
+<meta property="og:url" content="https://gpals8956-dot.github.io/wedding/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
@@ -56,19 +56,26 @@ animation:drop 3.2s cubic-bezier(.3,.6,.3,1) .6s forwards;filter:grayscale(1) co
 @keyframes drop{to{transform:translate(-50%,4%)}}
 @keyframes dropP{to{transform:translate(-50%,10%)}}
 .it-date{font-size:14px;font-weight:700;letter-spacing:2px;margin:18px 0 12px}
-.open-btn{font-family:var(--en);font-size:14px;color:var(--soft);border:1px solid #cfcfcf;border-radius:30px;padding:9px 38px;background:rgba(255,255,255,.4);
-opacity:0;animation:show 1s ease 3.4s forwards}
+.booth{cursor:pointer}
+.open-btn{font-family:var(--ko);font-size:17px;color:#fff;background:#3b3b3b;border:0;border-radius:30px;padding:14px 44px;box-shadow:0 3px 10px rgba(0,0,0,.18);
+opacity:0;animation:show 1s ease 3.4s forwards,nudge 1.8s ease-in-out 4.6s infinite}
 @keyframes show{to{opacity:1}}
 
 /* envelope */
-.env-sec{padding:150px 24px 40px;text-align:center}
-.env{position:relative;width:min(84%,330px);margin:0 auto;aspect-ratio:1.25/1}
-.env-back{position:absolute;inset:0;background:#222;border-radius:4px}
-.env-card{position:absolute;left:8%;right:8%;top:6%;bottom:14%;background:#fff center/cover no-repeat;transform:translateY(0);transition:transform 1.6s cubic-bezier(.3,.7,.2,1) .3s;box-shadow:0 2px 10px rgba(0,0,0,.2);filter:grayscale(.15)}
-.env.open .env-card{transform:translateY(-48%)}
-.env-front{position:absolute;inset:0;pointer-events:none}
+.env-sec{padding:230px 24px 40px;text-align:center}
+.env{position:relative;width:min(84%,330px);margin:0 auto;aspect-ratio:1.25/1;perspective:900px}
+.env-back{position:absolute;inset:0;background:#222;border-radius:4px;z-index:1}
+.env-card{position:absolute;left:8%;right:8%;top:6%;bottom:8%;background:#fff center/cover no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.25);filter:grayscale(.15);z-index:3;border:4px solid #fff}
+.env.open .env-card{animation:rise 2.6s cubic-bezier(.45,.05,.25,1) 1.2s forwards}
+@keyframes rise{0%{transform:translateY(0);z-index:3}55%{transform:translateY(-96%);z-index:3}56%{transform:translateY(-96%);z-index:7}100%{transform:translateY(-40%);z-index:7}}
+.env-front{position:absolute;inset:0;pointer-events:none;z-index:4}
+.env-flap{position:absolute;left:0;right:0;top:0;height:62%;transform-origin:50% 0;z-index:5;pointer-events:none}
+.env-flap svg{width:100%;height:100%;display:block;overflow:visible}
+.env.open .env-flap{animation:flap 1s cubic-bezier(.5,.1,.3,1) .35s forwards}
+@keyframes flap{0%{transform:rotateX(0);z-index:5}49%{z-index:5}50%{z-index:2}100%{transform:rotateX(180deg);z-index:2}}
+@keyframes nudge{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 .env-front svg{width:100%;height:100%;display:block}
-.hearts{position:absolute;left:0;right:0;top:64%;height:34%;pointer-events:none}
+.hearts{position:absolute;left:0;right:0;top:64%;height:34%;pointer-events:none;z-index:6}
 .hearts span{position:absolute;width:22px;height:20px;margin-left:-11px;display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:9px;font-weight:700;color:#333;
 opacity:0;transform:scale(.3)}
 .hearts span::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 21s-9-5.6-11-11C-.3 5.5 3 1 7 1c2.4 0 4 1.4 5 3 1-1.6 2.6-3 5-3 4 0 7.3 4.5 6 9-2 5.4-11 11-11 11z' fill='white' stroke='%23999' stroke-width='.8'/%3E%3C/svg%3E") center/contain no-repeat;z-index:-1}
@@ -191,13 +198,18 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 .c-row a svg{width:16px;height:16px;stroke:#777;fill:none;stroke-width:1.6}
 
 /* lightbox */
-#lb{position:fixed;inset:0;z-index:70;background:rgba(10,10,10,.94);display:flex;flex-direction:column}
+#lb{position:fixed;inset:0;z-index:70;background:#111;display:flex;flex-direction:column}
 #lb .lb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;color:#ccc;font-family:var(--en);font-size:13px}
 #lb .lb-close{color:#eee;font-size:26px;line-height:1}
 #lb .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 #lb .track::-webkit-scrollbar{display:none}
 #lb .track div{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:10px}
 #lb .track img{max-height:80vh;object-fit:contain}
+#lb .stage{position:relative;flex:1;display:flex;min-height:0}
+#lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:24px;line-height:44px;text-align:center;z-index:2}
+#lb .nav.p{left:8px}#lb .nav.n{right:8px}
+#lb .nav[disabled]{opacity:.25}
+#lb .hint{color:#999;font-size:12px;text-align:center;padding:10px 0 18px}
 
 .toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);background:rgba(40,40,40,.92);color:#fff;font-size:14px;padding:10px 18px;border-radius:20px;z-index:90;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1}
@@ -205,7 +217,7 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 </style>
 </head>
 <body class="paper">
-<script id="invite-data" type="application/json">{"groom":{"name":"황인호","nameEn":"Inho","relation":"장남","father":"황태언","mother":"조미애","phone":"010-4187-2050","fatherPhone":"","motherPhone":""},"bride":{"name":"김혜민","nameEn":"Hyemin","relation":"장녀","father":"김병극","mother":"김민길","phone":"010-7334-5480","fatherPhone":"010-7797-5480","motherPhone":"010-8115-5480"},"wedding":{"date":"2027-03-06","time":"11:00","venue":"하우스 오브 더 라움","hall":"B1 벨루스홀","address":"서울 광진구 능동로 81 더 라움 펜트하우스 지하 1층","lat":"","lng":"","mapQuery":"하우스오브더라움","naverUrl":"https://naver.me/GbDMwi5B","mapImage":"https://houseoftheraum.co.kr/wp-content/uploads/images/house_of_the_raum_map.jpg","mapEmbed":true,"info":"","subway":"2호선 · 7호선 건대입구역 5번 출구\n도보 약 5분","bus":"간선 240 · 지선 2222, 2224\n직행 3500 · 공항버스 6013\n마을버스 광진05","car":"내비게이션에 '하우스 오브 더 라움' 입력\n건물 지하 주차장 이용"},"texts":{"greetTitle":"소중한 분들을 초대합니다","greeting":"서로 다른 길을 걸어온 두 사람이\n이제 같은 곳을 바라보며\n한 길을 함께 걸어가려 합니다.\n\n저희의 새로운 시작을\n가까이에서 축복해 주시면\n더없는 기쁨으로 간직하겠습니다.","accountText":"멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.","rsvpText":"축하의 마음으로 참석해 주시는 분들을\n더욱 정성껏 모시고자 합니다.\n참석 여부를 알려 주세요.","closing":"저희 두 사람의 새로운 시작을\n함께 축복해 주셔서 감사합니다."},"accounts":{"groom":[],"bride":[]},"images":{"strip":["","","",""],"print":"images/print.jpg","cover":"images/cover.jpg","gallery":["images/g01.jpg","images/g02.jpg","images/g03.jpg","images/g04.jpg","images/g05.jpg","images/g06.jpg","images/g07.jpg","images/g08.jpg","images/g09.jpg","images/g10.jpg","images/g11.jpg","images/g12.jpg","images/g13.jpg","images/g14.jpg","images/g15.jpg","images/g16.jpg","images/g17.jpg","images/g18.jpg","images/g19.jpg","images/g20.jpg"]},"music":"","musicAuto":true,"stripMono":true,"guestbook":true,"rsvp":true,"apiUrl":"https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec","siteUrl":"https://github.com/gpals8956-dot/wedding/","preview":false,"skipIntro":false}</script>
+<script id="invite-data" type="application/json">{"groom":{"name":"황인호","nameEn":"Inho","relation":"장남","father":"황태언","mother":"조미애","phone":"010-4187-2050","fatherPhone":"010-6270-4408","motherPhone":"010-9181-4408"},"bride":{"name":"김혜민","nameEn":"Hyemin","relation":"장녀","father":"김병극","mother":"김민길","phone":"010-7334-5480","fatherPhone":"010-7797-5480","motherPhone":"010-8115-5480"},"wedding":{"date":"2027-03-06","time":"11:00","venue":"하우스 오브 더 라움","hall":"B1 벨루스홀","address":"서울 광진구 능동로 81 더 라움 펜트하우스 지하 1층","lat":"","lng":"","mapQuery":"하우스오브더라움","naverUrl":"https://naver.me/GbDMwi5B","mapImage":"https://houseoftheraum.co.kr/wp-content/uploads/images/house_of_the_raum_map.jpg","mapEmbed":true,"info":"","subway":"2호선 · 7호선 건대입구역 5번 출구\n도보 약 5분","bus":"간선 240 · 지선 2222, 2224\n직행 3500 · 공항버스 6013\n마을버스 광진05","car":"내비게이션에 '하우스 오브 더 라움' 입력\n건물 지하 주차장 이용"},"texts":{"openText":"청첩장 열어보기","greetTitle":"소중한 분들을 초대합니다","greeting":"요란하지 않게, 그러나 깊고 단단하게\n서로의 곁을 지키는 사람이 되겠습니다.\n저희의 소중한 날에\n귀한 걸음으로 함께해 주시면\n더없는 기쁨으로 간직하겠습니다.","accountText":"멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.","rsvpText":"축하의 마음으로 참석해 주시는 분들을\n더욱 정성껏 모시고자 합니다.\n참석 여부를 알려 주세요.","closing":"저희 두 사람의 새로운 시작을\n함께 축복해 주셔서 감사합니다."},"accounts":{"groom":[{"role":"신랑","bank":"국민은행","number":"402401-04-460003","owner":""},{"role":"아버지","bank":"국민은행","number":"717902-01-012210","owner":"황태언"},{"role":"어머니","bank":"국민은행","number":"549802-01-007732","owner":"조미애"}],"bride":[{"role":"신부","bank":"카카오뱅크","number":"3333-08-3653553","owner":"김혜민"},{"role":"아버지","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김병극"},{"role":"어머니","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김민길"}]},"images":{"strip":["","","",""],"print":"images/print.jpg","cover":"images/cover.jpg","gallery":["images/g01.jpg","images/g02.jpg","images/g03.jpg","images/g04.jpg","images/g05.jpg","images/g06.jpg","images/g07.jpg","images/g08.jpg","images/g09.jpg","images/g10.jpg","images/g11.jpg","images/g12.jpg","images/g13.jpg","images/g14.jpg","images/g15.jpg","images/g16.jpg","images/g17.jpg","images/g18.jpg","images/g19.jpg","images/g20.jpg"]},"music":"images/music.mp3","musicAuto":true,"stripMono":true,"guestbook":true,"rsvp":true,"apiUrl":"https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec","siteUrl":"https://gpals8956-dot.github.io/wedding/","preview":false,"skipIntro":false}</script>
 
 <div id="intro" class="paper">
   <div class="wrap">
@@ -216,7 +228,7 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
       <div class="strip" id="strip"></div>
     </div>
     <p class="it-date en" id="it-date"></p>
-    <button class="open-btn" id="open-btn" type="button">open invitation</button>
+    <button class="open-btn" id="open-btn" type="button"></button>
   </div>
 </div>
 
@@ -230,7 +242,8 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
     <div class="env" id="env">
       <div class="env-back"></div>
       <div class="env-card" id="env-card"></div>
-      <div class="env-front"><svg viewBox="0 0 125 100" preserveAspectRatio="none"><path d="M0 28 L62.5 62 L125 28 L125 100 L0 100 Z" fill="#161616"/><path d="M0 28 L62.5 62 L125 28" fill="none" stroke="#2e2e2e" stroke-width=".6"/><path d="M0 100 L52 58 M125 100 L73 58" stroke="#2a2a2a" stroke-width=".5"/></svg></div>
+      <div class="env-front"><svg viewBox="0 0 125 100" preserveAspectRatio="none"><path d="M0 0 L62.5 62 L125 0 L125 100 L0 100 Z" fill="#161616"/><path d="M0 100 L52 55 M125 100 L73 55" stroke="#2c2c2c" stroke-width=".5" fill="none"/></svg></div>
+      <div class="env-flap"><svg viewBox="0 0 125 62" preserveAspectRatio="none"><path d="M0 0 L125 0 L62.5 62 Z" fill="#262626" stroke="#333" stroke-width=".6"/><circle cx="62.5" cy="50" r="5" fill="#8c2f39"/><circle cx="62.5" cy="50" r="3.4" fill="none" stroke="#b5525d" stroke-width=".6"/></svg></div>
       <div class="hearts" id="hearts"></div>
     </div>
     <p class="sparkle">⋆ ˙ ✧</p>
@@ -313,7 +326,6 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
       <span class="en" id="closing-names"></span>
     </section>
     <div class="share"><button id="share-btn" type="button">청첩장 링크 복사</button></div>
-    <p class="foot">WITH LOVE</p>
   </main>
 </div>
 
@@ -371,7 +383,7 @@ word.split(' ').forEach((w, r) => {
     const s=el('span',null,ch);
     s.style.left=(50+(i-(w.length-1)/2)*10)+'%';
     s.style.top=(r*34+(i%2?3:0))+'%';
-    s.style.animationDelay=(1.6+li*0.09)+'s'; $('hearts').appendChild(s); li++;
+    s.style.animationDelay=(3.7+li*0.08)+'s'; $('hearts').appendChild(s); li++;
   });
 });
 $('nm-g').textContent = gEn; $('nm-b').textContent = bEn;
@@ -382,13 +394,17 @@ if (D.music) { bgm.src = D.music; bb.classList.remove('hide'); }
 function playBgm(){ if(!D.music) return; bgm.volume=.5; const p=bgm.play(); if(p&&p.then) p.then(()=>bb.classList.remove('off')).catch(()=>bb.classList.add('off')); }
 bb.onclick = () => { if (bgm.paused) playBgm(); else { bgm.pause(); bb.classList.add('off'); } };
 
+let opened=false;
 function openInvite(){
+  if (opened) return; opened=true;
   $('intro').classList.add('out');
   document.body.style.overflow='';
-  setTimeout(()=>{ $('intro').remove(); $('env').classList.add('open'); }, 700);
+  setTimeout(()=>{ $('intro')?.remove(); $('env').classList.add('open'); }, 700);
   if (D.musicAuto !== false) playBgm();
 }
+$('open-btn').textContent = T.openText || '청첩장 열어보기';
 $('open-btn').onclick = openInvite;
+document.querySelector('.booth').onclick = openInvite;
 if (D.skipIntro) { $('intro').remove(); $('env').classList.add('open'); }
 else document.body.style.overflow='hidden';
 
@@ -498,14 +514,18 @@ renderGal(false);
 function lightbox(start){
   const lb=el('div'); lb.id='lb';
   const top=el('div','lb-top'); const cnt=el('span'); const x=el('button','lb-close','×'); x.type='button'; x.setAttribute('aria-label','닫기');
-  top.append(cnt,x); const tr=el('div','track');
+  top.append(cnt,x); const tr=el('div','track'); const stage=el('div','stage');
+  const pv=el('button','nav p','‹'), nx=el('button','nav n','›'); pv.type=nx.type='button'; pv.setAttribute('aria-label','이전 사진'); nx.setAttribute('aria-label','다음 사진');
   gal.forEach(u=>{ const d=el('div'); const im=el('img'); im.src=u; im.alt=''; im.loading='lazy'; d.appendChild(im); tr.appendChild(d); });
-  lb.append(top,tr); document.body.appendChild(lb); document.body.style.overflow='hidden';
-  const upd=()=>{ cnt.textContent=(Math.round(tr.scrollLeft/tr.clientWidth)+1)+' / '+gal.length; };
+  stage.append(tr,pv,nx); lb.append(top,stage,el('p','hint','옆으로 밀거나 화살표를 눌러 넘겨 보세요')); document.body.appendChild(lb); document.body.style.overflow='hidden';
+  const cur=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+  const go=i=>{ i=Math.max(0,Math.min(gal.length-1,i)); tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'}); };
+  pv.onclick=()=>go(cur()-1); nx.onclick=()=>go(cur()+1);
+  const upd=()=>{ const i=cur(); cnt.textContent=(i+1)+' / '+gal.length; pv.disabled=i<=0; nx.disabled=i>=gal.length-1; };
   requestAnimationFrame(()=>{ tr.scrollLeft=start*tr.clientWidth; upd(); });
   tr.addEventListener('scroll',upd,{passive:true});
   const close=()=>{ lb.remove(); document.body.style.overflow=''; removeEventListener('keydown',key); };
-  const key=e=>{ if(e.key==='Escape') close(); if(e.key==='ArrowRight') tr.scrollBy({left:tr.clientWidth,behavior:'smooth'}); if(e.key==='ArrowLeft') tr.scrollBy({left:-tr.clientWidth,behavior:'smooth'}); };
+  const key=e=>{ if(e.key==='Escape') close(); if(e.key==='ArrowRight') go(cur()+1); if(e.key==='ArrowLeft') go(cur()-1); };
   x.onclick=close; addEventListener('keydown',key);
 }
 

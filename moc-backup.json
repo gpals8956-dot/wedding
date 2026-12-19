@@ -8,8 +8,8 @@
    "father": "황태언",
    "mother": "조미애",
    "phone": "010-4187-2050",
-   "fatherPhone": "",
-   "motherPhone": ""
+   "fatherPhone": "010-6270-4408",
+   "motherPhone": "010-9181-4408"
   },
   "bride": {
    "name": "김혜민",
@@ -39,8 +39,9 @@
    "car": "내비게이션에 '하우스 오브 더 라움' 입력\n건물 지하 주차장 이용"
   },
   "texts": {
+   "openText": "청첩장 열어보기",
    "greetTitle": "소중한 분들을 초대합니다",
-   "greeting": "서로 다른 길을 걸어온 두 사람이\n이제 같은 곳을 바라보며\n한 길을 함께 걸어가려 합니다.\n\n저희의 새로운 시작을\n가까이에서 축복해 주시면\n더없는 기쁨으로 간직하겠습니다.",
+   "greeting": "요란하지 않게, 그러나 깊고 단단하게\n서로의 곁을 지키는 사람이 되겠습니다.\n저희의 소중한 날에\n귀한 걸음으로 함께해 주시면\n더없는 기쁨으로 간직하겠습니다.",
    "accountText": "멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.",
    "rsvpText": "축하의 마음으로 참석해 주시는 분들을\n더욱 정성껏 모시고자 합니다.\n참석 여부를 알려 주세요.",
    "closing": "저희 두 사람의 새로운 시작을\n함께 축복해 주셔서 감사합니다."
@@ -49,48 +50,48 @@
    "groom": [
     {
      "role": "신랑",
-     "bank": "",
-     "number": "",
+     "bank": "국민은행",
+     "number": "402401-04-460003",
      "owner": ""
     },
     {
      "role": "아버지",
-     "bank": "",
-     "number": "",
-     "owner": ""
+     "bank": "국민은행",
+     "number": "717902-01-012210",
+     "owner": "황태언"
     },
     {
      "role": "어머니",
-     "bank": "",
-     "number": "",
-     "owner": ""
+     "bank": "국민은행",
+     "number": "549802-01-007732",
+     "owner": "조미애"
     }
    ],
    "bride": [
     {
      "role": "신부",
-     "bank": "",
-     "number": "",
-     "owner": ""
+     "bank": "카카오뱅크",
+     "number": "3333-08-3653553",
+     "owner": "김혜민"
     },
     {
      "role": "아버지",
-     "bank": "",
-     "number": "",
-     "owner": ""
+     "bank": "NH농협은행",
+     "number": "302-1051-4737-21",
+     "owner": "김병극"
     },
     {
      "role": "어머니",
-     "bank": "",
-     "number": "",
-     "owner": ""
+     "bank": "NH농협은행",
+     "number": "302-1051-4737-21",
+     "owner": "김민길"
     }
    ]
   },
   "guestbook": true,
   "rsvp": true,
   "apiUrl": "https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec",
-  "siteUrl": "https://github.com/gpals8956-dot/wedding",
+  "siteUrl": "https://gpals8956-dot.github.io/wedding/",
   "ogTitle": "",
   "ogDesc": "",
   "ogFrom": "cover",
@@ -130,7 +131,7 @@
    "g19.jpg",
    "g20.jpg"
   ],
-  "music": ""
+  "music": "music.mp3"
  },
- "musicName": ""
+ "musicName": "JOY (조이) – Je T’aime Lyrics (Color Coded HanRomEng).mp3"
 }
