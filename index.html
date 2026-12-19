@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="황인호 ♥ 김혜민 결혼합니다">
 <meta property="og:description" content="2027년 3월 6일 토요일 오전 11시 · 하우스 오브 더 라움">
-<meta property="og:image" content="https://gpals8956-dot.github.io/wedding/images/og.jpg?v=mxuf5xge">
+<meta property="og:image" content="https://gpals8956-dot.github.io/wedding/images/og.jpg?v=mxufzau8">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://gpals8956-dot.github.io/wedding/">
@@ -32,8 +32,15 @@ img{display:block;max-width:100%}
 .fade.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
 
+@supports not (aspect-ratio:1/1){
+.env{height:0;padding-top:67.2%}
+.env.sized{padding-top:0}
+.gal button{height:0;padding-top:100%}
+.map{height:0;padding-top:75%;position:relative}.map iframe{position:absolute;top:0;left:0}
+.strip div{height:0;padding-top:133%}
+}
 /* intro */
-#intro{position:fixed;inset:0;z-index:50;display:flex;justify-content:center;transition:opacity .9s ease}
+#intro{position:fixed;top:0;right:0;bottom:0;left:0;z-index:50;display:flex;justify-content:center;transition:opacity .9s ease}
 #intro.out{opacity:0;pointer-events:none}
 #intro .wrap{width:100%;display:flex;flex-direction:column;align-items:center;padding:28px 22px 30px;min-height:100%}
 .it-top{font-size:13px;font-weight:700;letter-spacing:.5px}
@@ -41,7 +48,7 @@ img{display:block;max-width:100%}
 .booth{position:relative;width:100%;flex:1;max-height:560px;min-height:380px;border-radius:4px;overflow:hidden;
 background:linear-gradient(90deg,#8f8f8f 0%,#d9d9d9 8%,#aaa 14%,#e8e8e8 26%,#b4b4b4 40%,#ececec 55%,#a9a9a9 72%,#dedede 86%,#8d8d8d 100%);
 box-shadow:inset 0 0 0 10px rgba(0,0,0,.08)}
-.booth::before{content:"";position:absolute;inset:18px 26px;background:linear-gradient(180deg,#5e5e5e,#bdbdbd 12%,#cfcfcf 60%,#9a9a9a);
+.booth::before{content:"";position:absolute;top:18px;bottom:18px;left:26px;right:26px;background:linear-gradient(180deg,#5e5e5e,#bdbdbd 12%,#cfcfcf 60%,#9a9a9a);
 box-shadow:inset 0 10px 18px rgba(0,0,0,.35),inset 0 -6px 12px rgba(0,0,0,.2)}
 .slot{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:44%;height:10px;background:#2b2b2b;border-radius:0 0 4px 4px;z-index:3}
 .strip{position:absolute;left:50%;top:18px;width:30%;transform:translate(-50%,-102%);background:#111;padding:5px 5px 0;z-index:2;
@@ -64,11 +71,11 @@ opacity:0;animation:show 1s ease 3.4s forwards,nudge 1.8s ease-in-out 4.6s infin
 /* envelope */
 .env-sec{padding:230px 24px 40px;text-align:center;overflow-x:clip}
 .env{position:relative;width:min(84%,330px);margin:0 auto;aspect-ratio:1.25/1;perspective:1600px}
-.env-back{position:absolute;inset:0;background:#232323;z-index:1}
+.env-back{position:absolute;top:0;right:0;bottom:0;left:0;background:#232323;z-index:1}
 .env-card{position:absolute;left:8%;right:8%;top:6%;bottom:8%;background:#fff center/cover no-repeat;box-shadow:0 2px 10px rgba(0,0,0,.25);filter:grayscale(.15);z-index:3;border:4px solid #fff}
 .env.open .env-card{animation:rise 2.6s cubic-bezier(.45,.05,.25,1) 1.2s forwards}
 @keyframes rise{0%{transform:translateY(0);z-index:3}55%{transform:translateY(-96%);z-index:3}56%{transform:translateY(-96%);z-index:7}100%{transform:translateY(-40%);z-index:7}}
-.env-front{position:absolute;inset:0;pointer-events:none;z-index:4}
+.env-front{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:4}
 .env-flap{position:absolute;left:0;right:0;top:0;height:62%;transform-origin:50% 0;z-index:5;pointer-events:none}
 .env-flap svg{width:100%;height:100%;display:block;overflow:visible}
 .env.open .env-flap{animation:flap 1s cubic-bezier(.5,.1,.3,1) .35s forwards}
@@ -78,7 +85,7 @@ opacity:0;animation:show 1s ease 3.4s forwards,nudge 1.8s ease-in-out 4.6s infin
 .hearts{position:absolute;left:0;right:0;top:64%;height:34%;pointer-events:none;z-index:6}
 .hearts span{position:absolute;width:22px;height:20px;margin-left:-11px;display:flex;align-items:center;justify-content:center;font-family:var(--en);font-size:9px;font-weight:700;color:#333;
 opacity:0;transform:scale(.3)}
-.hearts span::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 21s-9-5.6-11-11C-.3 5.5 3 1 7 1c2.4 0 4 1.4 5 3 1-1.6 2.6-3 5-3 4 0 7.3 4.5 6 9-2 5.4-11 11-11 11z' fill='white' stroke='%23999' stroke-width='.8'/%3E%3C/svg%3E") center/contain no-repeat;z-index:-1}
+.hearts span::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 21s-9-5.6-11-11C-.3 5.5 3 1 7 1c2.4 0 4 1.4 5 3 1-1.6 2.6-3 5-3 4 0 7.3 4.5 6 9-2 5.4-11 11-11 11z' fill='white' stroke='%23999' stroke-width='.8'/%3E%3C/svg%3E") center/contain no-repeat;z-index:-1}
 .env.open .hearts span{animation:pop .5s ease forwards}
 @keyframes pop{60%{opacity:1;transform:scale(1.15)}to{opacity:1;transform:scale(1)}}
 .sparkle{color:var(--faint);font-size:12px;margin:56px 0 14px;letter-spacing:4px}
@@ -127,7 +134,7 @@ main{padding-bottom:10px}
 
 .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:6px}
 .gal button{aspect-ratio:1;background:#ddd center/cover no-repeat;position:relative;filter:grayscale(.1)}
-.gal .more-ov{position:absolute;inset:0;background:rgba(0,0,0,.35);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}
+.gal .more-ov{position:absolute;top:0;right:0;bottom:0;left:0;background:rgba(0,0,0,.35);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}
 .more-link{display:block;margin:14px auto 0;font-size:13px;color:#888;text-decoration:underline}
 
 .acc{margin-top:26px;display:grid;gap:8px;text-align:left}
@@ -175,7 +182,7 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 #bgm-btn:not(.off) .mute{display:none}
 
 /* modal */
-.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.modal{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
 .sheet{background:#fff;width:100%;max-width:440px;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:26px 22px 28px;animation:up .3s ease}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .sheet h3{font-family:var(--en);font-size:17px;text-align:center;margin-bottom:18px;color:#444}
@@ -200,7 +207,7 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 .c-row a svg{width:16px;height:16px;stroke:#777;fill:none;stroke-width:1.6}
 
 /* lightbox */
-#lb{position:fixed;inset:0;z-index:70;background:#111;display:flex;flex-direction:column}
+#lb{position:fixed;top:0;right:0;bottom:0;left:0;z-index:70;background:#111;display:flex;flex-direction:column}
 #lb .lb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;color:#ccc;font-family:var(--en);font-size:13px}
 #lb .lb-close{color:#eee;font-size:26px;line-height:1}
 #lb .track{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -219,7 +226,7 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 </style>
 </head>
 <body class="paper">
-<script id="invite-data" type="application/json">{"groom":{"name":"황인호","nameEn":"Inho","relation":"장남","father":"황태언","mother":"조미애","phone":"010-4187-2050","fatherPhone":"010-6270-4408","motherPhone":"010-9181-4408"},"bride":{"name":"김혜민","nameEn":"Hyemin","relation":"장녀","father":"김병극","mother":"김민길","phone":"010-7334-5480","fatherPhone":"010-7797-5480","motherPhone":"010-8115-5480"},"wedding":{"date":"2027-03-06","time":"11:00","venue":"하우스 오브 더 라움","hall":"B1 벨루스홀","address":"서울 광진구 능동로 81 더 라움 펜트하우스 지하 1층","lat":"","lng":"","mapQuery":"하우스오브더라움","naverUrl":"https://naver.me/GbDMwi5B","mapImage":"https://houseoftheraum.co.kr/wp-content/uploads/images/house_of_the_raum_map.jpg","mapEmbed":true,"info":"","subway":"2호선 · 7호선 건대입구역 5번 출구\n도보 약 5분","bus":"간선 240 · 지선 2222, 2224\n직행 3500 · 공항버스 6013\n마을버스 광진05","car":"내비게이션에 '하우스 오브 더 라움' 입력\n건물 지하 주차장 이용"},"texts":{"openText":"청첩장 열어보기","greetTitle":"소중한 분들을 초대합니다","greeting":"요란하지 않게, 그러나 깊고 단단하게\n서로의 곁을 지키는 사람이 되겠습니다.\n저희의 소중한 날에\n귀한 걸음으로 함께해 주시면\n더없는 기쁨으로 간직하겠습니다.","accountText":"멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.","rsvpText":"축하의 마음으로 참석해 주시는 분들을\n더욱 정성껏 모시고자 합니다.\n참석 여부를 알려 주세요.","closing":"저희 두 사람의 새로운 시작을\n함께 축복해 주셔서 감사합니다."},"accounts":{"groom":[{"role":"신랑","bank":"국민은행","number":"402401-04-460003","owner":""},{"role":"아버지","bank":"국민은행","number":"717902-01-012210","owner":"황태언"},{"role":"어머니","bank":"국민은행","number":"549802-01-007732","owner":"조미애"}],"bride":[{"role":"신부","bank":"카카오뱅크","number":"3333-08-3653553","owner":"김혜민"},{"role":"아버지","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김병극"},{"role":"어머니","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김민길"}]},"images":{"strip":["","","",""],"print":"images/print.jpg","cover":"images/cover.jpg","gallery":["images/g01.jpg","images/g02.jpg","images/g03.jpg","images/g04.jpg","images/g05.jpg","images/g06.jpg","images/g07.jpg","images/g08.jpg","images/g09.jpg","images/g10.jpg","images/g11.jpg","images/g12.jpg","images/g13.jpg","images/g14.jpg","images/g15.jpg","images/g16.jpg","images/g17.jpg","images/g18.jpg","images/g19.jpg"]},"music":"images/music.mp3","musicAuto":true,"stripMono":true,"guestbook":true,"rsvp":true,"apiUrl":"https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec","siteUrl":"https://gpals8956-dot.github.io/wedding/","kakaoKey":"43c40acf006a47e3f2bd158b45bc7a9f","share":{"title":"황인호 ♥ 김혜민 결혼합니다","desc":"2027년 3월 6일 토요일 오전 11시 · 하우스 오브 더 라움","image":"https://gpals8956-dot.github.io/wedding/images/og.jpg?v=mxuf5xge"},"preview":false,"skipIntro":false}</script>
+<script id="invite-data" type="application/json">{"groom":{"name":"황인호","nameEn":"Inho","relation":"장남","father":"황태언","mother":"조미애","phone":"010-4187-2050","fatherPhone":"010-6270-4408","motherPhone":"010-9181-4408"},"bride":{"name":"김혜민","nameEn":"Hyemin","relation":"장녀","father":"김병극","mother":"김민길","phone":"010-7334-5480","fatherPhone":"010-7797-5480","motherPhone":"010-8115-5480"},"wedding":{"date":"2027-03-06","time":"11:00","venue":"하우스 오브 더 라움","hall":"B1 벨루스홀","address":"서울 광진구 능동로 81 더 라움 펜트하우스 지하 1층","lat":"","lng":"","mapQuery":"하우스오브더라움","naverUrl":"https://naver.me/GbDMwi5B","mapImage":"https://houseoftheraum.co.kr/wp-content/uploads/images/house_of_the_raum_map.jpg","mapEmbed":true,"info":"","subway":"2호선 · 7호선 건대입구역 5번 출구\n도보 약 5분","bus":"간선 240 · 지선 2222, 2224\n직행 3500 · 공항버스 6013\n마을버스 광진05","car":"내비게이션에 '하우스 오브 더 라움' 입력\n건물 지하 주차장 이용"},"texts":{"openText":"청첩장 열어보기","greetTitle":"소중한 분들을 초대합니다","greeting":"요란하지 않게, 그러나 깊고 단단하게\n서로의 곁을 지키는 사람이 되겠습니다.\n저희의 소중한 날에\n귀한 걸음으로 함께해 주시면\n더없는 기쁨으로 간직하겠습니다.","accountText":"멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.","rsvpText":"축하의 마음으로 참석해 주시는 분들을\n더욱 정성껏 모시고자 합니다.\n참석 여부를 알려 주세요.","closing":"저희 두 사람의 새로운 시작을\n함께 축복해 주셔서 감사합니다."},"accounts":{"groom":[{"role":"신랑","bank":"국민은행","number":"402401-04-460003","owner":""},{"role":"아버지","bank":"국민은행","number":"717902-01-012210","owner":"황태언"},{"role":"어머니","bank":"국민은행","number":"549802-01-007732","owner":"조미애"}],"bride":[{"role":"신부","bank":"카카오뱅크","number":"3333-08-3653553","owner":"김혜민"},{"role":"아버지","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김병극"},{"role":"어머니","bank":"NH농협은행","number":"302-1051-4737-21","owner":"김민길"}]},"images":{"strip":["","","",""],"print":"images/print.jpg","cover":"images/cover.jpg","gallery":["images/g01.jpg","images/g02.jpg","images/g03.jpg","images/g04.jpg","images/g05.jpg","images/g06.jpg","images/g07.jpg","images/g08.jpg","images/g09.jpg","images/g10.jpg","images/g11.jpg","images/g12.jpg","images/g13.jpg","images/g14.jpg","images/g15.jpg","images/g16.jpg","images/g17.jpg","images/g18.jpg","images/g19.jpg"]},"music":"images/music.mp3","musicAuto":true,"stripMono":true,"guestbook":true,"rsvp":true,"apiUrl":"https://script.google.com/macros/s/AKfycbxU3hporJmhNR-JWIl8iZVSswNwZD4u2ZTqJ9uCcPHeLOhic67alJLozl2GzKKM8jMo/exec","siteUrl":"https://gpals8956-dot.github.io/wedding/","kakaoKey":"43c40acf006a47e3f2bd158b45bc7a9f","share":{"title":"황인호 ♥ 김혜민 결혼합니다","desc":"2027년 3월 6일 토요일 오전 11시 · 하우스 오브 더 라움","image":"https://gpals8956-dot.github.io/wedding/images/og.jpg?v=mxufzau8"},"preview":false,"skipIntro":false}</script>
 
 <div id="intro" class="paper">
   <div class="wrap">
@@ -332,13 +339,20 @@ box-shadow:inset 0 2px 3px #fff,inset 0 -4px 10px rgba(170,170,180,.22),0 3px 8p
 </div>
 
 <div class="toast" id="toast"></div>
+<script>
+/* 안전장치: 아래 큰 스크립트에 문제가 생겨도 첫 화면에서 넘어갈 수 있게 */
+(function(){var b=document.getElementById('open-btn'),i=document.getElementById('intro');
+function f(){if(window.__inviteReady)return;if(i&&i.parentNode)i.parentNode.removeChild(i);document.body.style.overflow='';var e=document.getElementById('env');if(e)e.className+=' open';}
+if(b){b.textContent='청첩장 열어보기';b.onclick=f;} if(i)i.onclick=f;
+setTimeout(function(){if(!window.__inviteReady&&b){b.style.opacity=1;}},4000);})();
+</script>
 
 <script>
 {
 const D = JSON.parse(document.getElementById('invite-data').textContent);
 const PREVIEW_MODE = !!D.preview;
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const G = D.groom || {}, B = D.bride || {}, W = D.wedding || {}, IM = D.images || {}, T = D.texts || {};
 
@@ -411,7 +425,7 @@ function openInvite(){
   if (opened) return; opened=true;
   $('intro').classList.add('out');
   document.body.style.overflow='';
-  setTimeout(()=>{ $('intro')?.remove(); $('env').classList.add('open'); }, 700);
+  setTimeout(()=>{ { const it=$('intro'); if (it) it.remove(); } $('env').classList.add('open'); }, 700);
   if (D.musicAuto !== false) playBgm();
 }
 $('open-btn').textContent = T.openText || '청첩장 열어보기';
@@ -479,7 +493,7 @@ function tick(){
   $('c-m').textContent = String(Math.floor(s%3600/60)).padStart(2,'0'); $('c-s').textContent = String(s%60).padStart(2,'0');
   const today = new Date(); today.setHours(0,0,0,0);
   const dd = Math.round((new Date(Y,M-1,Dd) - today)/86400000);
-  $('dday').textContent = dd > 0 ? (gk+' ♥ '+bk+' 결혼식이 '+dd+'일 남았습니다') : dd === 0 ? '오늘, 두 사람이 결혼합니다' : (gk+' ♥ '+bk+'의 결혼식이 '+(-dd)+'일 지났습니다');
+  $('dday').textContent = dd > 0 ? (gk+' ♥ '+bk+'의 결혼식 D-'+dd) : dd === 0 ? '오늘, 두 사람이 결혼합니다' : (gk+' ♥ '+bk+', 함께한 지 '+(-dd)+'일째');
 }
 tick(); setInterval(tick, 1000);
 
@@ -542,7 +556,7 @@ function lightbox(start){
 }
 
 /* accounts */
-const accG = (D.accounts?.groom||[]).filter(a=>a.number), accB = (D.accounts?.bride||[]).filter(a=>a.number);
+const accG = ((D.accounts||{}).groom||[]).filter(a=>a.number), accB = ((D.accounts||{}).bride||[]).filter(a=>a.number);
 if (!accG.length && !accB.length) $('acc-sec').classList.add('hide');
 $('acc-text').textContent = T.accountText || '멀리서도 축하의 마음을\n전하고 싶으신 분들을 위해\n계좌번호를 안내드립니다.';
 [['신랑측', accG], ['신부측', accB]].forEach(([t, list]) => {
@@ -732,6 +746,7 @@ if (KKEY) {
 /* reveal */
 const io = 'IntersectionObserver' in window ? new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }),{threshold:.12}) : null;
 document.querySelectorAll('.fade').forEach(f => io ? io.observe(f) : f.classList.add('in'));
+window.__inviteReady = true;
 }
 </script>
 </body>
