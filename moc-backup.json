@@ -52,7 +52,7 @@
      "role": "신랑",
      "bank": "국민은행",
      "number": "402401-04-460003",
-     "owner": ""
+     "owner": "황인호"
     },
     {
      "role": "아버지",
@@ -82,8 +82,8 @@
     },
     {
      "role": "어머니",
-     "bank": "NH농협은행",
-     "number": "302-1051-4737-21",
+     "bank": "카카오뱅크",
+     "number": "3333-33-4668756",
      "owner": "김민길"
     }
    ]
@@ -96,7 +96,7 @@
   "ogTitle": "",
   "ogDesc": "",
   "ogFrom": "cover",
-  "ogPos": "41",
+  "ogPos": "75",
   "musicAuto": true,
   "stripMode": "print",
   "stripMono": true
@@ -129,9 +129,15 @@
    "g16.jpg",
    "g17.jpg",
    "g18.jpg",
-   "g19.jpg"
+   "g19.jpg",
+   "g20.jpg",
+   "g21.jpg",
+   "g22.jpg",
+   "g23.jpg",
+   "g24.jpg",
+   "g25.jpg"
   ],
   "music": "music.mp3"
  },
- "musicName": "JOY (조이) – Je T’aime Lyrics (Color Coded HanRomEng).mp3"
+ "musicName": "적재 - 때론 숲이 되어주오, 날 안아주오  Kpop  Lyrics  가사.mp3"
 }
