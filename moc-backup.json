@@ -96,7 +96,7 @@
   "ogTitle": "",
   "ogDesc": "",
   "ogFrom": "cover",
-  "ogPos": "75",
+  "ogPos": "76",
   "musicAuto": true,
   "stripMode": "print",
   "stripMono": true
@@ -131,11 +131,7 @@
    "g18.jpg",
    "g19.jpg",
    "g20.jpg",
-   "g21.jpg",
-   "g22.jpg",
-   "g23.jpg",
-   "g24.jpg",
-   "g25.jpg"
+   "g21.jpg"
   ],
   "music": "music.mp3"
  },
